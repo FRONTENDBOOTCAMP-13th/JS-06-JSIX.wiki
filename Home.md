@@ -62,10 +62,10 @@
 
 <table>
   <tr>
-    <td align="center"><img src="" width="100"></td>
-    <td align="center"><img src="" width="100"></td>
-    <td align="center"><img src="" width="100"></td>
-    <td align="center"><img src="" width="100"></td>
+    <td align="center"><img src="https://cdn.discordapp.com/attachments/1370063049607610520/1371400370726764604/919be7c08fcba250c9c30617e9b4d690.jpg?ex=6822ff9f&is=6821ae1f&hm=69edf418deb47d1ae0a478d33acfec64c74964fbe920bfd0ee782e36c9de6749&" width="200"></td>
+    <td align="center"><img src="https://cdn.discordapp.com/attachments/1370063049607610520/1371401337262047272/IMG_8943.png?ex=68230086&is=6821af06&hm=9a15d005306e7f09cc94b5792b863dbd51417b29b66277d113355d58705f2365&" width="200"></td>
+    <td align="center"><img src="https://cdn.discordapp.com/attachments/736940410055950358/1371400751393275904/cf96d713d451d6ebbeb2bb130f18bbaa1668cbe24ab15350d08291ddf729156b.mp4.gif?ex=6822fffa&is=6821ae7a&hm=6caf0607db45059bf6b61d0d57ca3f9877fa11642fdb1c890d15683735ef5ff2&" width="200"></td>
+    <td align="center"><img src="" width="200"></td>
   </tr>
 
   <tr>
