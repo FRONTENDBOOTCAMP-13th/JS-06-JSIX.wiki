@@ -66,6 +66,7 @@
     <td align="center"><img src="https://cdn.discordapp.com/attachments/1370063049607610520/1371401337262047272/IMG_8943.png?ex=68230086&is=6821af06&hm=9a15d005306e7f09cc94b5792b863dbd51417b29b66277d113355d58705f2365&" width="200"></td>
     <td align="center"><img src="https://cdn.discordapp.com/attachments/736940410055950358/1371400751393275904/cf96d713d451d6ebbeb2bb130f18bbaa1668cbe24ab15350d08291ddf729156b.mp4.gif?ex=6822fffa&is=6821ae7a&hm=6caf0607db45059bf6b61d0d57ca3f9877fa11642fdb1c890d15683735ef5ff2&" width="200"></td>
     <td align="center"><img src="" width="200"></td>
+<td align="center"><img src="https://media.discordapp.net/attachments/1335264763453771857/1371703727316275260/image.png?ex=68241a25&is=6822c8a5&hm=4206c69ab9734af9b6b24671f52045b755b58d1f367b3428200db36358f18f41&=&format=webp&quality=lossless" width="200"></td>
   </tr>
 
   <tr>
