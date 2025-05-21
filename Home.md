@@ -31,10 +31,11 @@
 <p>
 <h4>🌤️ 날씨 기반 음식 추천</h4>
 현재 위치의 날씨와 계절 정보를 바탕으로 어울리는 음식을 추천해줍니다.
+</p>
 <div style="text-align:center;">
   <img src="https://github.com/user-attachments/assets/a4f2b885-e0be-4366-8b92-621c3bdd7317" alt="날씨 기반 음식 추천 이미지" height="300">
 </div>
-</p>
+
 
 <p>
 <h4>😋 맛집/레시피 바로가기</h4>
