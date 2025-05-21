@@ -18,13 +18,12 @@
 <h4>🎡 카테고리별&상황별 메뉴 룰렛</h4>
 한식, 중식, 일식, 양식, 분식, 디저트 등의 카테고리와 혼밥, 데이트, 회식, 파티, 건강식, 야식 등의 상황별 메뉴를 추천받을 수 있습니다.
 
-<img src="https://github.com/user-attachments/assets/d533140e-0a0d-4e2c-a2e8-89c3944603a2" alt="이미지 설명" width="500">
+<img src="https://github.com/user-attachments/assets/d533140e-0a0d-4e2c-a2e8-89c3944603a2" alt="이미지 설명" width="1000">
 </p>
 <p>
 <h4>🪄 메뉴 커스터마이징</h4>
 메뉴를 직접 추가, 삭제, 수정할 수 있어 원하는 메뉴로 룰렛을 구성할 수 있습니다.
-
-![image](https://github.com/user-attachments/assets/8ffcecd0-373b-4ef5-8b72-3352b1edd32c)
+<img src="https://github.com/user-attachments/assets/8ffcecd0-373b-4ef5-8b72-3352b1edd32c" height="400">
 </p>
 <p>
 <h4>🌤️ 날씨 기반 음식 추천</h4>
