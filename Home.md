@@ -39,11 +39,12 @@
 
 <p>
 <h4>😋 맛집/레시피 바로가기</h4>
-추천받은 메뉴에 대해 네이버 지도 맛집 검색, 만개의 레시피 검색을 바로 할 수 있습니다.
-
-![image](https://github.com/user-attachments/assets/d2518b79-66f5-4861-8734-8597ff4208df)
-
 </p>
+추천받은 메뉴에 대해 네이버 지도 맛집 검색, 만개의 레시피 검색을 바로 할 수 있습니다.
+<div style="text-align:center;">
+  <img src="https://github.com/user-attachments/assets/d2518b79-66f5-4861-8734-8597ff4208df" alt="날씨 기반 음식 추천 이미지" height="300">
+</div>
+
 <h2 align= "center">
   ⚙️ 사용 기술 및 협업 도구 ⚙️
 </h2>
