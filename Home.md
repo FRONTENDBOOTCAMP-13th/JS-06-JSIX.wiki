@@ -30,10 +30,16 @@
 <p>
 <h4>🌤️ 날씨 기반 음식 추천</h4>
 현재 위치의 날씨와 계절 정보를 바탕으로 어울리는 음식을 추천해줍니다.
+
+![image](https://github.com/user-attachments/assets/a4f2b885-e0be-4366-8b92-621c3bdd7317)
+
 </p>
 <p>
 <h4>😋 맛집/레시피 바로가기</h4>
 추천받은 메뉴에 대해 네이버 지도 맛집 검색, 만개의 레시피 검색을 바로 할 수 있습니다.
+
+![image](https://github.com/user-attachments/assets/d2518b79-66f5-4861-8734-8597ff4208df)
+
 </p>
 <h2 align= "center">
   ⚙️ 사용 기술 및 협업 도구 ⚙️
