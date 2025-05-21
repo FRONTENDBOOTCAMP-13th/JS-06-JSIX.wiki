@@ -23,9 +23,9 @@
 <p>
 <h4>🪄 메뉴 커스터마이징</h4>
 메뉴를 직접 추가, 삭제, 수정할 수 있어 원하는 메뉴로 룰렛을 구성할 수 있습니다.
-<div style="text-align:center;">
-<img src="https://github.com/user-attachments/assets/8ffcecd0-373b-4ef5-8b72-3352b1edd32c" height="400">
-</div>
+
+<img src="https://github.com/user-attachments/assets/8ffcecd0-373b-4ef5-8b72-3352b1edd32c" height="400" style="display:block; margin:auto;">
+
 </p>
 <p>
 <h4>🌤️ 날씨 기반 음식 추천</h4>
