@@ -77,6 +77,7 @@ JS-06-JSIX/
 
 <details>
 <summary><b>카테고리, 상황별 필터 UI</b></summary>
+
 <table>
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/f6088430-bb74-4e43-bd32-f266a949be7f"/></td>
