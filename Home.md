@@ -164,9 +164,9 @@ JS-06-JSIX/
 <table>
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/d41459cf-4a11-4c3d-8a8f-0992bcba9847" width="200"></td>
-    <td align="center"><img src="./public/assets/img/profile/eom.png" width="200"></td>
-    <td align="center"><img src="./public/assets/img/profile/jo.gif" width="200"></td>
-    <td align="center"><img src="./public/assets/img/profile/cha.png" width="200"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/7f87642c-9fad-4be8-9d08-8adc753bbfe7" width="200"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/9f085713-1e01-45c0-9d1a-4447f3335f17" width="200"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/1c68787e-d658-4fd1-9f1c-68fbbe8dbb97" width="200"></td>
   </tr>
   <tr>
     <td align="center"><strong>팀장</strong></td>
