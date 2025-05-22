@@ -161,11 +161,11 @@ JS-06-JSIX/
 
 ### 활용 API
 <img src="https://github.com/user-attachments/assets/5699b009-0d32-4209-9313-f735f9e085b1"><br/>
-1) openWeather Current Weather Data API
+#### 1) openWeather Current Weather Data API
 - 사용자의 위도와 경도 위치 정보를 받아 해당 위치의 현재 날씨 데이터를 조회하고, 그에 맞는 메뉴를 추천해주는 용도로 이 API를 활용했습니다.
 
 <img src="https://github.com/user-attachments/assets/4060b388-056f-498b-acd3-3ab780b88d47"><br/>
-2)  kakao map API
+#### 2) kakao map API
 - 사용자의 위도/경도 좌표를 받아, Kakao 지도 API를 통해 해당 위치의 행정동(예: 시/구/동) 정보를 얻어내는 데 활용
 
 ## JSIX 구성원
