@@ -113,6 +113,8 @@ JS-06-JSIX/
 ### 5. 최근 뽑힌 메뉴 기록 🕘
 
 - **최근 선택된 메뉴** 5개를 저장 및 표시합니다.
+- **최근 선택한 메뉴**를 **로컬스토리지** 기반으로 저장하여, 새로고침하여도 기록이 유지됩니다.
+
 <details>
 <summary><b>최근 뽑힌 메뉴 기록 UI</b></summary>
   <img src="https://github.com/user-attachments/assets/a835ebfd-3aa1-4f2a-b336-e5bbfefd9946"/>
@@ -135,7 +137,6 @@ JS-06-JSIX/
 </details>
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
-### 기술 스택 & 협업 도구
   <table>
     <tr>
       <th>분류</th>
