@@ -83,6 +83,7 @@ JS-06-JSIX/
     <td align="center"><img src="https://github.com/user-attachments/assets/8c8c97d9-1679-40d7-8d75-dcd9c82e8e46"/></td>
   </tr>
 <table>
+
 </details>
 
 ### 2. 룰렛 돌리기 🎯
@@ -99,6 +100,7 @@ JS-06-JSIX/
     <td align="center"> <img src="https://github.com/user-attachments/assets/6a1da46f-0082-4ce4-ac49-770d317150e5"/></td>
   </tr>
 <table>
+
 </details>
 
 ### 3. 메뉴 섞기 / 메뉴 추가 / 초기화 🔄➕🧹
@@ -115,6 +117,7 @@ JS-06-JSIX/
     <td align="center"> <img src="https://github.com/user-attachments/assets/690d9197-de36-4e76-b4b1-29a73b125794"/></td>
   </tr>
 <table>
+
 </details>
 
 ### 4. 날씨 기반 추천 🌦️
