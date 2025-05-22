@@ -92,8 +92,14 @@ JS-06-JSIX/
 
 <details>
 <summary><b>룰렛돌리기, 모달 UI </b></summary>
-  <img src="https://github.com/user-attachments/assets/4a184f24-5519-461a-b2e8-8f6c7461eb5e"/>
-  <img src="https://github.com/user-attachments/assets/6a1da46f-0082-4ce4-ac49-770d317150e5"/>
+<table>
+  <tr>
+    <td align="center"> <img src="https://github.com/user-attachments/assets/4a184f24-5519-461a-b2e8-8f6c7461eb5e"/></td>
+    <td align="center"> <img src="https://github.com/user-attachments/assets/6a1da46f-0082-4ce4-ac49-770d317150e5"/></td>
+  </tr>
+<table>
+ 
+ 
 </details>
 
 ### 3. 메뉴 섞기 / 메뉴 추가 / 초기화 🔄➕🧹
@@ -234,6 +240,7 @@ JS-06-JSIX/
     <td align="center"><img src= "https://github.com/user-attachments/assets/82865e1d-5d02-419c-a4d9-c792864a5ff0"></td>
   </tr>
 </table>
+
 ### 2. 컬러
 
 - 식사의 이미지와 잘 어울리며 편안한 느낌을 주는 주황색을 메인 컬러로 사용
