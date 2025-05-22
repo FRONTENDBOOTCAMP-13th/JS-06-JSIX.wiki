@@ -149,8 +149,8 @@ JS-06-JSIX/
 
 ## 미리보기
 
-<img src= "https://github.com/FRONTENDBOOTCAMP-13th/JS-06-JSIX/pull/115#issuecomment-2899923776">
-<img src= "https://github.com/FRONTENDBOOTCAMP-13th/JS-06-JSIX/pull/115#issuecomment-2899924418">
+![image](https://github.com/user-attachments/assets/84f8eb50-7fe2-47fd-bec0-62527927da9f)
+![image](https://github.com/user-attachments/assets/9f792d9e-75cb-4dc3-a380-e4e8885adde9)
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
   <table>
