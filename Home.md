@@ -160,6 +160,16 @@ JS-06-JSIX/
 
 ## 📖 미리보기
 
+<table>
+  <tr>
+    <td align="center"><strong>팀장</strong></td>
+    <td align="center"><strong>팀원</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878914490418/KakaoTalk_20250522_141817416_01.gif?ex=6830054d&is=682eb3cd&hm=96bc7fe18d01315533b0ebd77946c5d3c3438fca605cf19f13e82f22309faa73&"/></td>
+    <td align="center"><img src="https://cdn.discordapp.com/attachments/736940410055950358/1374983137020612728/Screen_Recording_20250522_142649_KakaoTalk_1.gif?ex=68300855&is=682eb6d5&hm=299e6d8453333777779ac16076fbded0424d19293ee53e6d342d35a245626fe7&"/></td>
+  </tr>
+</table>
 <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878914490418/KakaoTalk_20250522_141817416_01.gif?ex=6830054d&is=682eb3cd&hm=96bc7fe18d01315533b0ebd77946c5d3c3438fca605cf19f13e82f22309faa73&"/>
 
 <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374983137020612728/Screen_Recording_20250522_142649_KakaoTalk_1.gif?ex=68300855&is=682eb6d5&hm=299e6d8453333777779ac16076fbded0424d19293ee53e6d342d35a245626fe7&"/>
