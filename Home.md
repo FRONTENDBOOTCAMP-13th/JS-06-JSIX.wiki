@@ -122,8 +122,16 @@ JS-06-JSIX/
 
 - **맛집 찾기** 버튼을 누르면 추천 메뉴를 파는 주변 식당들을 네이버 지도에서 볼 수 있습니다.
 <details>
-<summary><b>맛집 찾</b></summary>
+<summary><b>맛집 찾기</b></summary>
   <img src="https://github.com/user-attachments/assets/761c4195-d9a9-4466-a84e-14c108be26d3"/>
+</details>
+
+### 7. 레시피 보기 🍳
+
+- **레시피 보기** 버튼을 누르면 만개의 레시피 사이트에서 추천 메뉴를 만드는 법을 볼 수 있습니다.
+<details>
+<summary><b>레시피 보기</b></summary>
+  <img src="https://github.com/user-attachments/assets/868dad3c-526d-45e1-8be6-0794e1942c0d"/>
 </details>
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
