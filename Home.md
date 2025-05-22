@@ -163,7 +163,7 @@ JS-06-JSIX/
 
 <table>
   <tr>
-    <td align="center"><img src="./public/assets/img/profile/bae.jpg" width="200"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/d41459cf-4a11-4c3d-8a8f-0992bcba9847" width="200"></td>
     <td align="center"><img src="./public/assets/img/profile/eom.png" width="200"></td>
     <td align="center"><img src="./public/assets/img/profile/jo.gif" width="200"></td>
     <td align="center"><img src="./public/assets/img/profile/cha.png" width="200"></td>
