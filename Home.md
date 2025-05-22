@@ -94,8 +94,8 @@ JS-06-JSIX/
 
 <details>
 <summary><b>메뉴 섞기, 추가, 초기화 UI</b></summary>
-  <img src="./public/assets/img/screenshots/addImg.png"/>
-  <img src="./public/assets/img/screenshots/buttonImg.png"/>
+  <img src="https://github.com/user-attachments/assets/d8260e63-dd92-4861-8637-d9e49a5bab35">
+  <img src="https://github.com/user-attachments/assets/690d9197-de36-4e76-b4b1-29a73b125794"/>
 </details>
 
 ### 4. 날씨 기반 추천 🌦️
@@ -105,7 +105,7 @@ JS-06-JSIX/
 
 <details>
 <summary><b>날씨 기반 추천 UI</b></summary>
-    <img src="./public/assets/img/screenshots/weatherImg.png"/>
+    <img src="https://github.com/user-attachments/assets/bd0942d0-04e9-4ec6-8098-4ef9f11de0ee"/>
 </details>
 
 ### 5. 최근 뽑힌 메뉴 기록 🕘
@@ -113,7 +113,7 @@ JS-06-JSIX/
 - **최근 선택된 메뉴** 5개를 저장 및 표시합니다.
 <details>
 <summary><b>최근 뽑힌 메뉴 기록 UI</b></summary>
-  <img src="./public/assets/img/screenshots/recentMenuImg.png"/>
+  <img src="https://github.com/user-attachments/assets/a835ebfd-3aa1-4f2a-b336-e5bbfefd9946"/>
 </details>
 
 ## 사용 기술 및 협업 도구
