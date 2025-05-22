@@ -162,17 +162,14 @@ JS-06-JSIX/
 
 <table>
   <tr>
-    <td align="center"><strong>팀장</strong></td>
-    <td align="center"><strong>팀원</strong></td>
+    <td align="center"><strong>룰렛 돌리기</strong></td>
+    <td align="center"><strong>날씨 기반 메뉴 추천</strong></td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878914490418/KakaoTalk_20250522_141817416_01.gif?ex=6830054d&is=682eb3cd&hm=96bc7fe18d01315533b0ebd77946c5d3c3438fca605cf19f13e82f22309faa73&"/></td>
     <td align="center"><img src="https://cdn.discordapp.com/attachments/736940410055950358/1374983137020612728/Screen_Recording_20250522_142649_KakaoTalk_1.gif?ex=68300855&is=682eb6d5&hm=299e6d8453333777779ac16076fbded0424d19293ee53e6d342d35a245626fe7&"/></td>
   </tr>
 </table>
-<img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878914490418/KakaoTalk_20250522_141817416_01.gif?ex=6830054d&is=682eb3cd&hm=96bc7fe18d01315533b0ebd77946c5d3c3438fca605cf19f13e82f22309faa73&"/>
-
-<img src="https://cdn.discordapp.com/attachments/736940410055950358/1374983137020612728/Screen_Recording_20250522_142649_KakaoTalk_1.gif?ex=68300855&is=682eb6d5&hm=299e6d8453333777779ac16076fbded0424d19293ee53e6d342d35a245626fe7&"/>
 
 <br />
 
@@ -228,7 +225,18 @@ JS-06-JSIX/
 ![메인 페이지 1](https://github.com/user-attachments/assets/c87237f7-7b3f-4b9c-8448-0e8a079df446)
 ![메인페이지(외식) - 모달 1](https://github.com/user-attachments/assets/b4b4845d-02c9-459f-a6f5-ba84fbfa10dc)
 ![메인페이지(날씨) - 모달 1](https://github.com/user-attachments/assets/82865e1d-5d02-419c-a4d9-c792864a5ff0)
-
+<table>
+  <tr>
+    <td align="center"><strong>메인페이지 1</strong></td>
+    <td align="center"><strong>메인페이지(외식)</strong></td>
+    <td align="center"><strong>메인페이지(날씨)</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src= "https://github.com/user-attachments/assets/c87237f7-7b3f-4b9c-8448-0e8a079df446"></td>
+    <td align="center"><img src= "https://github.com/user-attachments/assets/b4b4845d-02c9-459f-a6f5-ba84fbfa10dc"></td>
+    <td align="center"><img src= "https://github.com/user-attachments/assets/82865e1d-5d02-419c-a4d9-c792864a5ff0"></td>
+  </tr>
+</table>
 ### 2. 컬러
 
 - 식사의 이미지와 잘 어울리며 편안한 느낌을 주는 주황색을 메인 컬러로 사용
