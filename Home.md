@@ -236,7 +236,7 @@ JS-06-JSIX/
 [🌐 배포 사이트 바로가기](https://menuroulett6.netlify.app/)
 <br/>
 
-**즐거운 식사시간 되세요!**  
+**맛점하세요!**  
 **Happy Coding & Happy Lunch 🍽️**
 
 ---
