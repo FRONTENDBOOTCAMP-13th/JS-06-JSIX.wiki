@@ -148,9 +148,7 @@ JS-06-JSIX/
 </details>
 
 ## 미리보기
-
-![image](https://github.com/user-attachments/assets/84f8eb50-7fe2-47fd-bec0-62527927da9f)
-![image](https://github.com/user-attachments/assets/9f792d9e-75cb-4dc3-a380-e4e8885adde9)
+ <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878428082237/KakaoTalk_20250522_141817416.gif?ex=6830054c&is=682eb3cc&hm=588eb8e5d2bacf58e18bd19ac6b5ffc5f4143553f9ce27e22c5eb12f65aa6f92&"/>
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
   <table>
