@@ -77,14 +77,12 @@ JS-06-JSIX/
 
 <details>
 <summary><b>카테고리, 상황별 필터 UI</b></summary>
-
 <table>
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/f6088430-bb74-4e43-bd32-f266a949be7f"/></td>
     <td align="center"><img src="https://github.com/user-attachments/assets/8c8c97d9-1679-40d7-8d75-dcd9c82e8e46"/></td>
   </tr>
-<table>
-
+</table>
 </details>
 
 ### 2. 룰렛 돌리기 🎯
@@ -100,7 +98,7 @@ JS-06-JSIX/
     <td align="center"> <img src="https://github.com/user-attachments/assets/4a184f24-5519-461a-b2e8-8f6c7461eb5e"/></td>
     <td align="center"> <img src="https://github.com/user-attachments/assets/6a1da46f-0082-4ce4-ac49-770d317150e5"/></td>
   </tr>
-<table>
+</table>
 
 </details>
 
@@ -117,7 +115,7 @@ JS-06-JSIX/
     <td align="center"><img src="https://github.com/user-attachments/assets/d8260e63-dd92-4861-8637-d9e49a5bab35"></td>
     <td align="center"> <img src="https://github.com/user-attachments/assets/690d9197-de36-4e76-b4b1-29a73b125794"/></td>
   </tr>
-<table>
+</table>
 
 </details>
 
