@@ -146,6 +146,10 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/2bed9df7-ddbb-4036-96ff-5ab6fcdcd92a"/>
 </details>
 
+## 미리보기
+![image](https://github.com/user-attachments/assets/804ad278-9402-4860-927c-1fa600b82658)
+
+
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
   <table>
     <tr>
