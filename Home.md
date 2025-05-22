@@ -118,6 +118,14 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/a835ebfd-3aa1-4f2a-b336-e5bbfefd9946"/>
 </details>
 
+### 6. 맛집 찾기 🍽️
+
+- **맛집 찾기** 버튼을 누르면 추천 메뉴를 파는 주변 식당들을 네이버 지도에서 볼 수 있습니다.
+<details>
+<summary><b>맛집 찾</b></summary>
+  <img src="https://github.com/user-attachments/assets/761c4195-d9a9-4466-a84e-14c108be26d3"/>
+</details>
+
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
 ### 기술 스택 & 협업 도구
   <table>
