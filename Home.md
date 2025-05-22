@@ -222,9 +222,6 @@ JS-06-JSIX/
 
 ### 1. 디자인 시안
 
-![메인 페이지 1](https://github.com/user-attachments/assets/c87237f7-7b3f-4b9c-8448-0e8a079df446)
-![메인페이지(외식) - 모달 1](https://github.com/user-attachments/assets/b4b4845d-02c9-459f-a6f5-ba84fbfa10dc)
-![메인페이지(날씨) - 모달 1](https://github.com/user-attachments/assets/82865e1d-5d02-419c-a4d9-c792864a5ff0)
 <table>
   <tr>
     <td align="center"><strong>메인페이지 1</strong></td>
