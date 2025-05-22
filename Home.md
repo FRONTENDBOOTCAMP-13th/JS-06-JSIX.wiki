@@ -139,7 +139,7 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/868dad3c-526d-45e1-8be6-0794e1942c0d"/>
 </details>
 
-### 3. 공유 기능
+### 3. 공유 기능 🌐
 - **클립보드 복사**로 뽑힌 메뉴의 모달창 링크를 복사할 수 있습니다.
 - **카카오톡 API**를 연동하여 이미지와 함께 룰렛 링크를 전달할 수 있습니다.
 <details>
@@ -147,8 +147,9 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/2bed9df7-ddbb-4036-96ff-5ab6fcdcd92a"/>
 </details>
 
-## 미리보기
- <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878428082237/KakaoTalk_20250522_141817416.gif?ex=6830054c&is=682eb3cc&hm=588eb8e5d2bacf58e18bd19ac6b5ffc5f4143553f9ce27e22c5eb12f65aa6f92&"/>
+## 📖 미리보기
+<img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878914490418/KakaoTalk_20250522_141817416_01.gif?ex=6830054d&is=682eb3cd&hm=96bc7fe18d01315533b0ebd77946c5d3c3438fca605cf19f13e82f22309faa73&"/>
+<img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878428082237/KakaoTalk_20250522_141817416.gif?ex=6830054c&is=682eb3cc&hm=588eb8e5d2bacf58e18bd19ac6b5ffc5f4143553f9ce27e22c5eb12f65aa6f92&"/>
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
   <table>
