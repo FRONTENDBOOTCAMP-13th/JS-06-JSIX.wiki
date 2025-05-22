@@ -159,6 +159,13 @@ JS-06-JSIX/
     </tr>
   </table>
 ### 활용 API
+1) openWeather Current Weather Data API
+<img src="https://github.com/user-attachments/assets/5699b009-0d32-4209-9313-f735f9e085b1">
+- 전 세계의 실시간 날씨 정보를 제공하는 API입니다.
+- 이번 프로젝트에서는 사용자의 위도와 경도 위치 정보를 받아 해당 위치의 현재 날씨 데이터를 조회하고, 그에 맞는 메뉴를 추천해주는 용도로 이 API를 활용했습니다.
+
+
+
 ## JSIX 구성원
 
 <table>
