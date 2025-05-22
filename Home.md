@@ -1,8 +1,8 @@
 <div align="center">
 
-# JSIX - 룰렛돌리기
+# JSIX - Vanilla Project
 
-### "오늘의 메뉴추천 룰렛"
+### "오늘의 메뉴 추천 룰렛"
 
 </div>
 
