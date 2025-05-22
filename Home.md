@@ -8,17 +8,20 @@
 
 </div>
 
+<br />
 
 ## 💻 프로젝트 개요
 
 - **오늘의 메뉴 추천 룰렛**은 메뉴 선택을 쉽고 재미있게 도와주는 웹 애플리케이션입니다.
 - 사용자가 직접 메뉴를 입력하거나, **카테고리** 기반 /  **상황** 기반 / **날씨** 기반 추천을 통해 메뉴를 고를 수 있으며, 선택된 메뉴로 **맛집 검색** 또는 **레시피 보기** 기능을 이용할 수 있습니다. 
 
+<br />
 
 ## 📊 프로젝트 플로우차트
 
 ![image](https://github.com/user-attachments/assets/188884c8-7c4d-499f-9b6a-48c5f013ffd9)
 
+<br />
 
 ## 🗂 프로젝트 구조
 
@@ -60,6 +63,8 @@ JS-06-JSIX/
 ├── package-lock.json
 └── 기타 설정 파일들 (.prettier, .eslintrc 등)
 ```
+
+<br />
 
 ## 💡 주요기능 
 
@@ -123,6 +128,8 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/a835ebfd-3aa1-4f2a-b336-e5bbfefd9946"/>
 </details>
 
+<br />
+
 ## 💡 추가기능  
 
 ### 1. 맛집 찾기 🍽️
@@ -149,9 +156,13 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/2bed9df7-ddbb-4036-96ff-5ab6fcdcd92a"/>
 </details>
 
+<br />
+
 ## 📖 미리보기
 <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878914490418/KakaoTalk_20250522_141817416_01.gif?ex=6830054d&is=682eb3cd&hm=96bc7fe18d01315533b0ebd77946c5d3c3438fca605cf19f13e82f22309faa73&"/>
 <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374983137020612728/Screen_Recording_20250522_142649_KakaoTalk_1.gif?ex=68300855&is=682eb6d5&hm=299e6d8453333777779ac16076fbded0424d19293ee53e6d342d35a245626fe7&"/>
+
+<br />
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
   <table>
@@ -195,6 +206,7 @@ JS-06-JSIX/
     </tr>
   </table>
 
+<br />
 
 ## 🎨 UI/UX
 
@@ -202,24 +214,25 @@ JS-06-JSIX/
 ![메인페이지(외식) - 모달 1](https://github.com/user-attachments/assets/b4b4845d-02c9-459f-a6f5-ba84fbfa10dc)
 ![메인페이지(날씨) - 모달 1](https://github.com/user-attachments/assets/82865e1d-5d02-419c-a4d9-c792864a5ff0)
 
-1. 컬러
+### 1. 컬러
 
 - 식사의 이미지와 잘 어울리며 편안한 느낌을 주는 주황색을 메인 컬러로 사용
 
      ![Frame 1427](https://github.com/user-attachments/assets/11fc7899-6120-433b-b717-51d00fc72dc7)
 
-2. 버튼
+### 2. 버튼
 
 - 용도별로 다른 디자인의 버튼 사용
 
   ![Frame 1432](https://github.com/user-attachments/assets/0d21df23-2a74-4faf-8dc6-626d6d3b7e58)
 
-3. 아이콘
+### 3. 아이콘
 
 - 아이콘 라이브러리를 통한 심플한 라인 아이콘 사용
 
   ![Frame 1431](https://github.com/user-attachments/assets/c1d48a1d-c2c1-45ee-86b6-28f3435cdbbb)
 
+<br />
 
 ## 🌟 향후 고도화 방안 
 
@@ -230,6 +243,8 @@ JS-06-JSIX/
 ### 2. 맛집 & 레시피 보기 기능 고도화
 - 네이버 지역 검색 API를 활용해 평점이 높은 식당 추천
 - 식품의약품안전처 레시피 API 활용해 레시피를 추천 모달 내에서 구현
+
+<br />
 
 ## 👨‍💻 JSIX 구성원
 
@@ -267,6 +282,8 @@ JS-06-JSIX/
     </td>
   </tr>
 </table>
+
+<br />
 
 ## 💭 프로젝트 소감
 
