@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="![iMac 24 inch](https://github.com/user-attachments/assets/30e45cf8-2d8f-41df-9a23-0203b2abc42a)" />
+
 # JSIX - Vanilla Project
 
 ### "오늘의 메뉴 추천 룰렛"
