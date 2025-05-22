@@ -198,9 +198,9 @@ JS-06-JSIX/
 
 ## 🎨 UI/UX
 
-![메인 페이지 1](https://github.com/user-attachments/assets/219a537d-f680-499e-be72-11d787d75c18)
-![메인페이지(날씨) - 모달 1](https://github.com/user-attachments/assets/2f88850a-0517-494f-8d0c-7d88dab5885e)
-![메인페이지(외식) - 모달 1](https://github.com/user-attachments/assets/da6beddc-66b2-4cc1-a3d4-aeb5eb27c4e9)
+![메인 페이지 1](https://github.com/user-attachments/assets/c87237f7-7b3f-4b9c-8448-0e8a079df446)
+![메인페이지(외식) - 모달 1](https://github.com/user-attachments/assets/b4b4845d-02c9-459f-a6f5-ba84fbfa10dc)
+![메인페이지(날씨) - 모달 1](https://github.com/user-attachments/assets/82865e1d-5d02-419c-a4d9-c792864a5ff0)
 
 1. 컬러
 
