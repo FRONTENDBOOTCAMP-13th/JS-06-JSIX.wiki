@@ -159,9 +159,9 @@ JS-06-JSIX/
 <br />
 
 ## 📖 미리보기
+
 <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878914490418/KakaoTalk_20250522_141817416_01.gif?ex=6830054d&is=682eb3cd&hm=96bc7fe18d01315533b0ebd77946c5d3c3438fca605cf19f13e82f22309faa73&"/>
 <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374983137020612728/Screen_Recording_20250522_142649_KakaoTalk_1.gif?ex=68300855&is=682eb6d5&hm=299e6d8453333777779ac16076fbded0424d19293ee53e6d342d35a245626fe7&"/>
-
 
 <br />
 
@@ -211,23 +211,25 @@ JS-06-JSIX/
 
 ## 🎨 UI/UX
 
+### 1. 디자인 시안
+
 ![메인 페이지 1](https://github.com/user-attachments/assets/c87237f7-7b3f-4b9c-8448-0e8a079df446)
 ![메인페이지(외식) - 모달 1](https://github.com/user-attachments/assets/b4b4845d-02c9-459f-a6f5-ba84fbfa10dc)
 ![메인페이지(날씨) - 모달 1](https://github.com/user-attachments/assets/82865e1d-5d02-419c-a4d9-c792864a5ff0)
 
-### 1. 컬러
+### 2. 컬러
 
 - 식사의 이미지와 잘 어울리며 편안한 느낌을 주는 주황색을 메인 컬러로 사용
 
      ![Frame 1427](https://github.com/user-attachments/assets/11fc7899-6120-433b-b717-51d00fc72dc7)
 
-### 2. 버튼
+### 3. 버튼
 
 - 용도별로 다른 디자인의 버튼 사용
 
   ![Frame 1432](https://github.com/user-attachments/assets/0d21df23-2a74-4faf-8dc6-626d6d3b7e58)
 
-### 3. 아이콘
+### 4. 아이콘
 
 - 아이콘 라이브러리를 통한 심플한 라인 아이콘 사용
 
