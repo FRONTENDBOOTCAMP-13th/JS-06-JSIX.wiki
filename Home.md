@@ -116,8 +116,8 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/a835ebfd-3aa1-4f2a-b336-e5bbfefd9946"/>
 </details>
 
-## 사용 기술 및 협업 도구
-
+## 기술 스택 & 협업 도구 & 활용 API
+### 기술 스택 & 협업 도구
   <table>
     <tr>
       <th>분류</th>
@@ -158,7 +158,7 @@ JS-06-JSIX/
       </td>
     </tr>
   </table>
-
+### 활용 API
 ## JSIX 구성원
 
 <table>
