@@ -69,8 +69,8 @@ JS-06-JSIX/
 <details>
 <summary><b>카테고리, 상황별 필터 UI</b></summary>
 
-  <img src="./public/assets/img/screenshots/categoryImg.png"/>
-  <img src="./public/assets/img/screenshots/listImg.png"/>
+  <img src="https://github.com/user-attachments/assets/f6088430-bb74-4e43-bd32-f266a949be7f"/>
+  <img src="https://github.com/user-attachments/assets/ed6cd881-86e7-44c5-ac7d-cff8561368ae"/>
 
 </details>
 
@@ -82,8 +82,8 @@ JS-06-JSIX/
 
 <details>
 <summary><b>룰렛돌리기, 모달 UI </b></summary>
-  <img src="./public/assets/img/screenshots/rouletteImg.png"/>
-  <img src="./public/assets/img/screenshots/modalImg.png"/>
+  <img src="https://github.com/user-attachments/assets/4a184f24-5519-461a-b2e8-8f6c7461eb5e"/>
+  <img src="https://github.com/user-attachments/assets/6a1da46f-0082-4ce4-ac49-770d317150e5"/>
 </details>
 
 ### 3. 메뉴 섞기 / 메뉴 추가 / 초기화 🔄➕🧹
