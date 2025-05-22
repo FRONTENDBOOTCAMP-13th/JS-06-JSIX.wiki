@@ -6,12 +6,12 @@
 
 </div>
 
-## 프로젝트 개요
+## 💻프로젝트 개요💻
 
 - **오늘의 메뉴 추천 룰렛**은 점심 메뉴 선택을 쉽고 재미있게 도와주는 웹 애플리케이션입니다.
 - **카테고리**별과 **상황**별로 다양한 메뉴를 룰렛으로 돌려 추천받을 수 있으며, **날씨와 계절**에 따라 어울리는 음식도 추천해줍니다.
 
-## 프로젝트 플로우차트
+## 📊프로젝트 플로우차트📊
 
 ![image](https://github.com/user-attachments/assets/188884c8-7c4d-499f-9b6a-48c5f013ffd9)
 
@@ -27,16 +27,16 @@ JS-06-JSIX/
 
 ├── src/ # 소스 코드
 │ ├── 📁 components/
-│ │ ├── ButtonManager.ts
-│ │ ├── LinkShare.ts
-│ │ ├── MenuHistory.ts
-│ │ ├── MenuManager.ts
-│ │ ├── Modal.ts
-│ │ ├── RouletteWheel.ts
-│ │ └── WeatherFoodRecommender.ts
+│ │ ├── ButtonManager.ts   # 버튼별 이벤트 연결, 날씨 추천 인스턴스 생성 컴포넌트
+│ │ ├── LinkShare.ts   # 링크 복사, 카카오톡 공유 컴포넌트
+│ │ ├── MenuHistory.ts   # 최근 추천 메뉴 기록/표시 컴포넌트
+│ │ ├── MenuManager.ts   # 메뉴 필터링, 룰렛 데이터 처리, UI 렌더링 컴포넌트
+│ │ ├── Modal.ts    # 추천 결과 모달 생성 및 각종 부가 기능
+│ │ ├── RouletteWheel.ts   # 룰렛 그리고 돌리는 컴포넌트
+│ │ └── WeatherFoodRecommender.ts   # 위치/날씨 기반 메뉴 추천, 관련 모달 표시
 
 │ ├── 📁 data/
-│ │ └── menuList.ts
+│ │ └── menuList.ts   # 메뉴 리스트
 
 │ ├── 📁 styles/
 │ │ ├── custom.css
@@ -44,10 +44,10 @@ JS-06-JSIX/
 │ │ ├── homePage.css
 │ │ └── reset.css
 
-│ └── main.ts
+│ └── main.ts   # 앱 초기화, 카카오 API, 이벤트 바인딩, 아이콘 생성
 
 ├── README.md
-├── index.html
+├── index.html   # 앱의 HTML 진입점
 ├── .env
 ├── .gitignore
 ├── vite.config.js
