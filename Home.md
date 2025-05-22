@@ -59,7 +59,7 @@ JS-06-JSIX/
 └── 기타 설정 파일들 (.prettier, .eslintrc 등)
 ```
 
-## 💡 주요기능 미리보기
+## 💡 주요기능 
 
 ### 1. 카테고리별 메뉴 불러오기 🍱
 
@@ -120,7 +120,9 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/a835ebfd-3aa1-4f2a-b336-e5bbfefd9946"/>
 </details>
 
-### 6. 맛집 찾기 🍽️
+## 💡 추가기능  
+
+### 1. 맛집 찾기 🍽️
 
 - **맛집 찾기** 버튼을 누르면 추천 메뉴를 파는 주변 식당들을 네이버 지도에서 볼 수 있습니다.
 <details>
@@ -128,7 +130,7 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/761c4195-d9a9-4466-a84e-14c108be26d3"/>
 </details>
 
-### 7. 레시피 보기 🍳
+### 2. 레시피 보기 🍳
 
 - **레시피 보기** 버튼을 누르면 만개의 레시피 사이트에서 추천 메뉴를 만드는 법을 볼 수 있습니다.
 <details>
@@ -136,9 +138,13 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/868dad3c-526d-45e1-8be6-0794e1942c0d"/>
 </details>
 
-### 8. 공유기능
+### 3. 공유기능
 - **클립보드 복사**로 뽑힌 메뉴의 모달창 링크를 복사할 수 있습니다.
 - **카카오톡 API**를 연동하여 이미지와 함께 룰렛 링크를 전달할 수 있습니다.
+<summary><b>레시피 보기</b></summary>
+  <img src="https://github.com/user-attachments/assets/ece3d5af-5cef-4876-8359-77aab1a5882b"/>
+</details>
+
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
   <table>
