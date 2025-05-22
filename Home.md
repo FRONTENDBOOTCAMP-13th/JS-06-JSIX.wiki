@@ -16,7 +16,7 @@
 ![image](https://github.com/user-attachments/assets/188884c8-7c4d-499f-9b6a-48c5f013ffd9)
 
 
-## 프로젝트 구조
+## 🗂 프로젝트 구조
 
 ```
 JS-06-JSIX/
