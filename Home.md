@@ -149,7 +149,7 @@ JS-06-JSIX/
 
 ## 📖 미리보기
 <img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878914490418/KakaoTalk_20250522_141817416_01.gif?ex=6830054d&is=682eb3cd&hm=96bc7fe18d01315533b0ebd77946c5d3c3438fca605cf19f13e82f22309faa73&"/>
-<img src="https://cdn.discordapp.com/attachments/736940410055950358/1374979878428082237/KakaoTalk_20250522_141817416.gif?ex=6830054c&is=682eb3cc&hm=588eb8e5d2bacf58e18bd19ac6b5ffc5f4143553f9ce27e22c5eb12f65aa6f92&"/>
+<img src="https://cdn.discordapp.com/attachments/736940410055950358/1374983137020612728/Screen_Recording_20250522_142649_KakaoTalk_1.gif?ex=68300855&is=682eb6d5&hm=299e6d8453333777779ac16076fbded0424d19293ee53e6d342d35a245626fe7&"/>
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
   <table>
