@@ -1,6 +1,6 @@
 <div align="center">
 
-![iMac 24 inch](https://github.com/user-attachments/assets/3517ea0b-9686-4d92-971f-4f825143c62d)
+![iMac 24 inch](https://github.com/user-attachments/assets/60e7e6e4-679a-48ac-a89f-1b9fba50f8f1)
 
 # JSIX - Vanilla Project
 
