@@ -143,7 +143,7 @@ JS-06-JSIX/
 - **카카오톡 API**를 연동하여 이미지와 함께 룰렛 링크를 전달할 수 있습니다.
 <details>
 <summary><b>카카오톡 공유</b></summary>
-  <img src="https://github.com/user-attachments/assets/30d57f8a-2491-4c33-9a31-1f6f593b086d"/>
+  <img src="https://github.com/user-attachments/assets/2bed9df7-ddbb-4036-96ff-5ab6fcdcd92a"/>
 </details>
 
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
