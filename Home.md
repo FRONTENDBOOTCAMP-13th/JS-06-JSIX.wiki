@@ -203,16 +203,19 @@ JS-06-JSIX/
 1. 컬러
 
 - 식사의 이미지와 잘 어울리며 편안한 느낌을 주는 주황색을 메인 컬러로 사용
+
      ![Frame 1427](https://github.com/user-attachments/assets/11fc7899-6120-433b-b717-51d00fc72dc7)
 
 2. 버튼
 
 - 용도별로 다른 디자인의 버튼 사용
+
   ![Frame 1432](https://github.com/user-attachments/assets/0d21df23-2a74-4faf-8dc6-626d6d3b7e58)
 
 3. 아이콘
 
 - 아이콘 라이브러리를 통한 심플한 라인 아이콘 사용
+
   ![Frame 1431](https://github.com/user-attachments/assets/c1d48a1d-c2c1-45ee-86b6-28f3435cdbbb)
 
 
