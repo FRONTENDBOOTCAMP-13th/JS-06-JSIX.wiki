@@ -178,6 +178,11 @@ JS-06-JSIX/
 
 <img src="https://github.com/user-attachments/assets/9396199f-02c1-49a7-8b3d-6419483918e8">
 - 
+
+## 🎨 UI/UX
+
+
+
 ## 👨‍💻 JSIX 구성원
 
 <table>
