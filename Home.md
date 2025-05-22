@@ -136,6 +136,10 @@ JS-06-JSIX/
   <img src="https://github.com/user-attachments/assets/868dad3c-526d-45e1-8be6-0794e1942c0d"/>
 </details>
 
+### 8. 공유기능
+- **클립보드 복사**로 뽑힌 메뉴의 모달창 링크를 복사할 수 있습니다.
+- **카카오톡 API**를 연동하여 이미지와 함께 룰렛 링크를 전달할 수 있습니다.
+
 ## ⚙️ 기술 스택 & 협업 도구 & 활용 API
   <table>
     <tr>
