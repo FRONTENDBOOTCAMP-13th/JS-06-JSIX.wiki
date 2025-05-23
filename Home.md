@@ -168,7 +168,7 @@ JS-06-JSIX/
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/29fad4d7-a688-453f-a857-3d30bd1c3e93"></td>
     <td align="center"> <img src="https://github.com/user-attachments/assets/6721ac64-2ff7-4ad8-ac7f-b07685349c7f"/></td>
-    <td align="center"> <img src="https://github.com/user-attachments/assets/250c5a36-91ab-40d1-a287-fdaf336e2ae8"/></td>
+    <td align="center"> <img src="![katalk](https://github.com/user-attachments/assets/af4a94da-46ba-4d92-bd24-a104239bbaf5)"/></td>
   </tr>
 </table>
 </details>
